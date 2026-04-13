@@ -5,15 +5,15 @@ Claude Code plugins for AI-assisted development.
 ## Installation
 
 ```bash
-claude plugin marketplace add agentic-eng/agentic-eng-marketplace
+claude plugin marketplace add yoselabs/yoselabs-marketplace
 ```
 
 ## Available Plugins
 
 | Plugin | Description | Install |
 |--------|-------------|---------|
-| [agent-harness](https://github.com/agentic-eng/agent-harness) | Deterministic quality gates for AI agents. 36 Rego policies across Python, JS/TS, Docker, Dokploy. Auto-detects stacks, runs all checks in <500ms. | `claude plugin install agent-harness@agentic-eng` |
+| [agent-harness](https://github.com/yoselabs/agent-harness) | Deterministic quality gates for AI agents. 36 Rego policies across Python, JS/TS, Docker, Dokploy. Auto-detects stacks, runs all checks in <500ms. | `claude plugin install agent-harness@yoselabs` |
 
 ## About
 
-[Agentic Engineering](https://github.com/agentic-eng) builds tools that make AI agents more effective through deterministic feedback loops.
+[Agentic Engineering](https://github.com/yoselabs) builds tools that make AI agents more effective through deterministic feedback loops.

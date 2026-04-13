@@ -1,7 +1,7 @@
 {
-  "name": "agentic-eng",
+  "name": "yoselabs",
   "owner": {
-    "name": "agentic-eng"
+    "name": "yoselabs"
   },
   "metadata": {
     "description": "Agentic Engineering — tools and skills for AI-assisted development",
@@ -12,7 +12,7 @@
       "name": "agent-harness",
       "source": {
         "source": "url",
-        "url": "https://github.com/agentic-eng/agent-harness.git"
+        "url": "https://github.com/yoselabs/agent-harness.git"
       },
       "description": "Deterministic quality gates for AI agents. 36 Rego policies across Python, JavaScript, Docker, Dokploy. Auto-detects stacks, runs all checks in <500ms.",
       "version": "0.1.0",
